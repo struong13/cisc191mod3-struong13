@@ -4,7 +4,7 @@ package edu.sdccd.cisc191;
 import java.util.*;
 
 public class Main {
-    public static void main(String[] args){
+    public static void main(String[] Args){
 
         List<Shape> shapes = new ArrayList<>();
         shapes.add(new Circle("A",2));
