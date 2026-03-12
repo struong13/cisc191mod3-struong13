@@ -4,7 +4,7 @@ package edu.sdccd.cisc191;
 import java.util.*;
 
 public class Main {
-    public static void main(String[] Args){
+    public static void main(String[] args){
 
         List<Shape> shapes = new ArrayList<>();
         shapes.add(new Circle("A",2));
@@ -18,5 +18,11 @@ public class Main {
         shapes.sort(Comparator.comparingDouble(Shape::area));
         System.out.println("Sorted by area:");
         shapes.forEach(System.out::println);
+
+        Circle c1 = new Circle("X",2);
+        Circle c2 = new Circle("Y",2);
+
+        System.out.println("Equality test: " + c1.equals(c2));
     }
+
 }
