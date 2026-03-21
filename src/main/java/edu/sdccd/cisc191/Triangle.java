@@ -10,6 +10,12 @@ public class Triangle extends Shape {
     // Constructor sets the triangle side lengths
     public Triangle(String name, double a, double b, double c){
         super(name);
+
+        // should check for invalid inputs
+        if (name == null || name.trim().isEmpty() || a < 0 || b < 0 || c < 0) {
+            throw new IllegalArgumentException("Invalid Input for Triangle Parameter");
+        } 
+
         this.a = a;
         this.b = b;
         this.c = c;
