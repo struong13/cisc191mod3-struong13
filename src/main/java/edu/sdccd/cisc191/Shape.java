@@ -8,7 +8,7 @@ public abstract class Shape implements Measurable  {
     String name;
 
     //Constructor sets the shape name
-    Shape(String name){
+    Shape (String name) {
         this.name = name;
     }
 
@@ -17,13 +17,13 @@ public abstract class Shape implements Measurable  {
     public abstract double perimeter();
 
     //Returns the description of the shape
-    public String describe(){
+    public String describe() {
         return name;
     }
 
     //Override toString so the printed objects will have descriptions
     @Override
-    public String toString(){
+    public String toString() {
         return describe();
     }
 }

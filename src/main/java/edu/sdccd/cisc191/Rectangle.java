@@ -9,6 +9,12 @@ public class Rectangle extends Shape {
     // Constructor initializes rectangle dimensions
     public Rectangle(String name, double width, double height){
         super(name);
+
+        // should add a check for invalid inputs
+        if (name == null || name.trim().isEmpty() || width < 0 || height < 0) {
+            throw new IllegalArgumentException("Invalid Input for Rectangle Parameter");
+        }
+
         this.width = width;
         this.height = height;
     }
